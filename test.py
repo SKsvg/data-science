@@ -24,8 +24,11 @@ Z = np.linalg.inv(np.dot(Y,X))
 DX = np.dot(Y,y) #X transpose with y vector
 
 theta = np.dot(Z,DX)
-#print(theta) #~2,~1 print as data as y has
+print(theta) #~2,~1 print as data as y has
 
 y_hat = np.dot(X,theta)
 plot(x,y,y_hat)
 #print(x.shape, y.shape, X.shape)
+
+mse = np.mean((y - y_hat)**2) #mean square error
+print(mse)
